@@ -1,0 +1,23 @@
+part 1
+1) python fails on second operation it can not add integer to string and need to convert it manualy
+
+typescript does not fails and adds integer to string without converting so in third and second command of console.log
+
+c# does not fails
+
+2)javascript allows implicit coercion but it may cause confusion
+python does not allows and you should do manualy
+c# allows implicit coercion and it is safe
+3)tyoe script is a weak typing language which may cause unexpected errors 
+python and c# is strong typed because they need implicit coercion which reduces risk of errors
+
+
+
+part 2
+
+1) in c# you should declare variables type 
+in type script under x there is red line but code works this is because this code is correct for javascript
+python runs the code
+2) compiler does not allow on c#
+typescript retunrs type of boolen
+python returns boolean
